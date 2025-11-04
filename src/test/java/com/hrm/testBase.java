@@ -1,7 +1,10 @@
 package com.hrm;
 
+import org.openqa.selenium.remote.RemoteWebDriver;
+
 public class testBase {
 
+	public static RemoteWebDriver driver;
 	public static void main(String[] args) throws InterruptedException {
 		
 		
@@ -26,8 +29,8 @@ public class testBase {
 
 
 	private static void closeBrowser() {
-		// TODO Auto-generated method stub
-		
+
+		driver.quit();
 	}
 
 
